@@ -1,0 +1,5 @@
+[theme]
+primaryColor = "#7402c6"          # Buttons, accents
+backgroundColor = "#8f52fa"       # MAIN background
+secondaryBackgroundColor = "#f85661"   # SIDEBAR background
+textColor = "#FFFFFF"             # You need light text for dark backgrounds
